@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #EFEFEF;
+}
+.btn-primary{
+  background: #176AE5;
+  border-color: #176AE5;
+}
+.btn:hover{
+  background: #1b74fa;
+}

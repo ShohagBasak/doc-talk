@@ -1,0 +1,8 @@
+nav a.active{
+    border-bottom: 3px solid black;
+    font-weight: 700;
+    
+}
+a:hover{
+    background: rgba(128, 128, 128, 0.349);
+}
